@@ -98,14 +98,14 @@ class _AchievementPageState extends State<AchievementPage> {
                               Expanded(
                                 child: Text('$grade-р анги', style: bold(16)),
                               ),
-                              Text('${done[grade]! * 50}%', style: bold(15)),
+                              Text('${done[grade]! * 20}%', style: bold(15)),
                             ],
                           ),
                           const SizedBox(height: 8),
-                          bar(done[grade]! / 2),
+                          bar(done[grade]! / 5),
                           const SizedBox(height: 6),
                           Text(
-                            '2 хичээлээс ${done[grade]} дууссан',
+                            '5 хичээлээс ${done[grade]} дууссан',
                             style: const TextStyle(fontSize: 13),
                           ),
                         ],
