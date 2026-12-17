@@ -36,7 +36,12 @@ Future<List<RowData>> history() async {
 
 Future<List<RowData>> questions(int topic) async {
   // SQL функц бас id өсөх дарааллаар хариултуудыг шалгана.
-  return await db.from('questions').select().eq('topic_id', topic).order('id');
+    return await db
+      .from('questions')
+      .select()
+      .eq('topic_id', topic)
+      .eq('is_active', true)
+      .order('id');
 }
 
 // Оноог утаснаас илгээхгүй. SQL доторх save_attempt тооцно.
